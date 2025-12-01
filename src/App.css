@@ -1,0 +1,80 @@
+.rectangle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+
+  /* Shape */
+  border-radius: 18px;
+  background: #ffffff;
+  padding: 20px;
+
+  /* Shadow */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+  /* Scroll Area */
+  height: 420px;
+  overflow-y: auto;
+
+  /* Smooth scroll */
+  scroll-behavior: smooth;
+}
+
+/* Scrollbar Style */
+.rectangle::-webkit-scrollbar {
+  width: 8px;
+}
+.rectangle::-webkit-scrollbar-thumb {
+  background: #cfcfcf;
+  border-radius: 10px;
+}
+.rectangle::-webkit-scrollbar-thumb:hover {
+  background: #b5b5b5;
+}
+
+/* Person Row */
+.person-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 10px;
+  border-radius: 12px;
+  width: 100%;
+  background: #f8f9fa;
+  transition: 0.2s ease;
+}
+
+.person-row:hover {
+  background: #eef1f3;
+}
+
+/* Avatar */
+.img-avatar {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Text inside rectangle */
+.content .name {
+  font-weight: 600;
+  font-size: 18px;
+  margin: 0;
+}
+
+.content .date {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+.no-birthdays {
+  width: 100%;
+  padding: 30px 0;
+  text-align: center;
+  border-radius: 14px;
+  color: #555;
+  font-size: 18px;
+  font-weight: 500;
+}
